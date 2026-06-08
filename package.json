@@ -1,0 +1,19 @@
+{
+  "name": "projectmanagement-app-backend",
+  "version": "1.0.0",
+  "description": "A project management app with nodejs backend",
+  "keywords": [
+    "nodejs",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Karan Kumar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
